@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UnityProject\\Terrain_Geration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\control script\\planecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\control script\\planecamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\texturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\texturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|c:\\unityproject\\terrain_geration\\assets\\control script\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\control script\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\control script\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\control script\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\control script\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\control script\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29FD59EE-4A92-DB10-A816-8819E0BBFB3F}|Assembly-CSharp-Editor.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\editor\\mapgeneratoreditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29FD59EE-4A92-DB10-A816-8819E0BBFB3F}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\mapgeneratoreditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\endlessterrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\endlessterrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\falloffgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\falloffgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\mapdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\meshgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meshgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|C:\\UnityProject\\Terrain_Geration\\assets\\scripts\\noise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F58FBDD-3459-44BF-DAC1-9F08EEAE4C0C}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\noise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 208,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\control script\\PlayerController.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\control script\\PlayerController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:18:49.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlaneCamera.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\PlaneCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\control script\\PlaneCamera.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\PlaneCamera.cs",
+              "RelativeToolTip": "Assets\\control script\\PlaneCamera.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:20:46.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Utilities.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\Utilities.cs",
+              "RelativeDocumentMoniker": "Assets\\control script\\Utilities.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\Utilities.cs",
+              "RelativeToolTip": "Assets\\control script\\Utilities.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:11:08.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Plane.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\Plane.cs",
+              "RelativeDocumentMoniker": "Assets\\control script\\Plane.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\control script\\Plane.cs",
+              "RelativeToolTip": "Assets\\control script\\Plane.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAuwDgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:19:52.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FalloffGenerator.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\FalloffGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FalloffGenerator.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\FalloffGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FalloffGenerator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:54:47.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EndlessTerrain.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\EndlessTerrain.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EndlessTerrain.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\EndlessTerrain.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EndlessTerrain.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:26:14.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MapGenerator.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MapGenerator.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MapGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MapGenerator.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswDAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:58:38.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TextureGenerator.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\TextureGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TextureGenerator.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\TextureGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TextureGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAjwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:46:12.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MapGeneratorEditor.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Editor\\MapGeneratorEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\MapGeneratorEditor.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Editor\\MapGeneratorEditor.cs",
+              "RelativeToolTip": "Assets\\Editor\\MapGeneratorEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:26:16.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Noise.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\Noise.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Noise.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\Noise.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Noise.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:44:14.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MeshGenerator.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MeshGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeshGenerator.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MeshGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeshGenerator.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAIwPkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:22:01.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MapDisplay.cs",
+              "DocumentMoniker": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MapDIsplay.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MapDIsplay.cs",
+              "ToolTip": "C:\\UnityProject\\Terrain_Geration\\Assets\\Scripts\\MapDIsplay.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MapDIsplay.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:04:16.914Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

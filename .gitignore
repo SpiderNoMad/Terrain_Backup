@@ -1,0 +1,54 @@
+# ========== Unity Folders to Ignore ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+
+# ========== Unity Asset Store ==========
+Assets/AssetStoreTools*
+
+# ========== Crash Reports ==========
+sysinfo.txt
+
+# ========== Auto-generated Visual Studio files ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ========== Build artifacts ==========
+*.apk
+*.aab
+*.exe
+*.dll
+*.app
+*.ipa
+
+# ========== Unity Cache ==========
+*.log
+*.obj
+*.exp
+*.pdb
+
+# ========== OS files ==========
+.DS_Store
+Thumbs.db
+
+# ========== Git LFS files (optional) ==========
+# (If using Git LFS, these will be tracked automatically)
+# *.psd
+# *.fbx
+# *.unity
+# *.prefab
+# *.png
+# *.jpg
+# *.wav
